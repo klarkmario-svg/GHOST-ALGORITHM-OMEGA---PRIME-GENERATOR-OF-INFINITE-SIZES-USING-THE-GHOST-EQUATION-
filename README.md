@@ -1,6 +1,8 @@
 # GHOST-ALGORITHM-OMEGA---PRIME-GENERATOR-OF-INFINITE-SIZES-USING-THE-GHOST-EQUATION-
 The Omega Generator produces prime numbers of infinite size—you define the size of the prime number, and the code generates it.
 
+CHECK THE ARTICLE IN THE 'MAIN' TO UNDERSTAND HOW THE MATH IN THECODE WORKS 
+
  WHAT THIS CODE DOES, AND THE AUTHOR'S IDEA
 ================================================================================
  THIS CODE GENERATES PRIMES AT THE SCALE THE GHOST EQUATION REACHES —
